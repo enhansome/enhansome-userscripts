@@ -1,7 +1,7 @@
 {
   "items": [],
   "metadata": {
-    "last_updated": "2026-11-27T19:09:12.131Z",
+    "last_updated": "2026-11-28T17:47:00.526Z",
     "original_repository_info": {
       "archived": false,
       "description": "📖  A curated list of Awesome Userscripts.",
@@ -13,7 +13,7 @@
       "open_issues": 8,
       "owner": "awesome-scripts",
       "repo": "awesome-userscripts",
-      "stars": 3632,
+      "stars": 3635,
       "topics": [
         "ad-blocking",
         "awesome",
